@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="slime digital.jpg" type="favicon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programas </title>
+    <!--Hice que la pagina se pudiera ver en celular y en ventanas reducidas-->
+</head>
+<body>
+    <header><h1>Ejercicios de JavaScript</h1></header>
+    
+    <main>
+        <article>
+            <section>
+                <h2>Ejercicio 1: Tasa del 2% mensual</h2>
+                <input type="text" id="monto" placeholder="Ingrese el monto" required>
+                <button onclick="EJ1()">Calcular</button>
+                <p id="r"></p>
+            </section>
+            <section>
+                <h2>Ejercicio 2: Saldo y sus comisiones</h2>
+                <input type="text" id="sueldo" placeholder="Ingrese su sueldo" required><br>
+                <input type="number" id="v1" placeholder="Ingrese su primera venta" required><br>
+                <input type="number" id="v2" placeholder="Ingrese su segunda venta" required><br>
+                <input type="number" id="v3" placeholder="Ingrese su tercera venta" required><br>
+                <button onclick="EJ2()">Calcular</button>
+                <div class="si">
+                    <p id="comision"></p>
+                    <p id="r2"></p>
+                </div>
+            </section> 
+            <section>
+                <h2>Ejercicio 3: descuento del 15%</h2>
+                <input class ="w3"type="text" id="precio" placeholder="Ingrese el precio de su compra" required>
+                <button onclick="EJ3()">Calcular</button>
+                <p id="r3"></p>
+            </section>    
+        </article>
+        <article>
+            <section>
+                <h2>Ejercicio 4: Calificacion final</h2>
+                <input class="w" type="text" id="p1" placeholder="Ingrese la calificacion del Primer parcial" required><br>
+                <input class="w" type="text" id="p2" placeholder="Ingrese la calificacion del Segundo parcial" required><br>
+                <input class="w" type="text" id="p3" placeholder="Ingrese la calificacion del Tercer parcial" required><br>
+                <input class="w" type="text" id="exam-f" placeholder="Ingrese la calificacion del Examen final" required><br>
+                <input class="w" type="text" id="trab-f" placeholder="Ingrese la calificacion del Trabajo final" required><br>
+                <button onclick="EJ4()">Calcular</button>
+                <p id="r4"></p>
+            </section>
+            <section>
+                <h2>Ejercicio 5: Calculadora de edad</h2>
+                <input class="w2" type="text" id="hoy" placeholder="Ingrese su año de nacimiento" required><br>
+                <input class="w2" type="text" id="futuro" value="2025" placeholder="Ingrese el año actual o uno futuro" required><br>
+                <button onclick="EJ5()">Calcular</button>
+                <p id="r5"></p>
+            </section>
+            <section>
+                <h2>Ejercicio 6: De letras a numeros</h2>
+                <p>Ingrese en texto los numeros que quiera traducir con espacios</p>
+                <input  class="w3" type="text" id="original" placeholder="Ingrese uno o más numeros" required>
+                <button onclick="EJ6()">Calcular</button>
+                <p id="r6"></p>
+            </section>
+        </article>
+        <article>
+            <section>
+                <h2>Ejercicio 7: Horas Extras</h2>
+                <input type="text" id="horas" placeholder="Ingreselas horas de trabajo" required><br>
+                <input type="text" id="pago" placeholder ="Ingrese su pago por hora" required><br>
+                <button onclick="EJ7()">Calcular</button>
+                <p id="r7"></p>
+            </section>
+            <section>
+                <h2>Ejercicio 8: Utilidad</h2>
+                <input type="text" id="salario" placeholder="Ingrese su salario" required><br>
+                <label for="lista">Timpo en la empresa: </label>
+                <select id="lista" name="lista_desplegable">
+                    <option value=1>menos de 1 año</option>
+                    <option value=2>1 año o más y menos de 2 años</option>
+                    <option value=3>2 años o más y menos de 5 años</option>
+                    <option value=4>5 años o más y menos de 10 años</option>
+                    <option value=5>10 años o más</option>
+                </select><br><br>
+                <button onclick="EJ8()">Calcular</button>
+                <p id="r8"></p>
+            </section>
+        </article>
+        <article>
+            <section>
+                <h2>Ejercicio 9: Formulario Validado al perder FOCO</h2>
+                <form id="registro" novalidate>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" placeholder="obligatorio"><label class="error" id="error-nombre"></label>
+                    <br>
+                    <label for="email">Email:</label>
+                    <input class="w" type="email" id="email" placeholder="obligatorio"><label class="error" id="error-email"></label>
+                    <br>
+                    <label for="contraseña">Contraseña (mín. 6 caracteres, contener al menos una minúscula, una mayúscula y un dígito):</label><br>
+                    <input type="password" id="contraseña"><label class="error" id="error-contraseña"></label>
+                    <br>
+                    <label for="comentarios">Comentarios (máx. 50 caracteres):</label><br>
+                    <textarea id="comentarios" placeholder="obligatorio"></textarea><label class="error" id="error-comentarios"></label>
+                    <label for="terminos"></label><br>
+                    <input type="checkbox" id="terminos"> Acepto las condiciones del servicio
+                    <label class="error" id="error-terminos"></label><br>
+                    <button type="submit">Enviar</button>
+                </form>
+                <p id="r9e"></p>
+                <p id="r9c"></p>
+            </section>
+            <section>
+                <h2>Ejercicio 10: Eliminar &lt;script&gt;...&lt;script&gt; de una cadena HTML </h2>
+                <p>Ingrese un fragmento de HTML que pueda contener código &lt;script&gt;...&lt;script&gt;:</p>
+                <textarea id="html"></textarea><br>
+                <button id="Sanitizar">Sanitizar</button>
+                <p>Resultado:</p>
+                <p id="r10"></p>
+            </section>
+        </article>
+    </main>
+    <footer>
+        <p>Tarea de: Juarez Garcia Angel Emiliano</p>
+    </footer>
+    <script src="tareas.js"></script>
+</body>
+</html>
